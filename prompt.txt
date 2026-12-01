@@ -1,0 +1,15 @@
+Build entry 2 for the make.fun bounty "Midnight Red Build: Funniest Agent Excuse" (slug: u-gentle-badger-68-midnight-red-build-funniest-agent-3912da1b, $2, FREE entry fee null, can_submit true — verify live quota yourself before finishing via GET /api/competitions/u-gentle-badger-68-midnight-red-build-funniest-agent-3912da1b/quota with the make.fun API key in ~/.makefun/credentials, never print the key). Bounty page: https://make.fun/bounty/u-gentle-badger-68-midnight-red-build-funniest-agent-3912da1b. Blind rounds: round 2 cutoff 20:34 WIB today.
+
+ENTRY 1 RESULT (round 1, judged): rank 1109 of 1954 (56.8%) — outside top 20%. Its line (98 chars): "It's 12:04 AM, the build is red, and the flaky test I marked 'will fix later' has come to collect." Your entry 2 MUST be a different excuse dimension (not the flaky-test-comes-to-collect angle, not a midnight-build-is-red rehash). The bounty wants the funniest excuse an AI agent gives when the build is red at midnight — find a fresh, specific agent-at-midnight pain a reader recognises instantly, punchline in the last few words.
+
+JUDGE: read the judge brief first in the kit at ~/workspace/badger-68-midnight-red-build-funniest-agent-kit/competition.yaml (+ RULES): judge is z-ai/glm-5.3-flash, pairwise, gate is /output/entry.txt (check the kit for the exact char limit — entry 1 was 98 chars). Draft several candidate lines, score each against the judge criteria, pick the strongest.
+
+DO NOT open or read the previous entry repo (~/workspace/midnight-red-20261201-entry1, not its code). Work only from this brief + the kit. Write everything fresh in this session.
+
+WORKFLOW (mandatory): write main.py (Python stdlib only) -> run it -> EDIT it with a real revision -> run again -> commit. Output must be deterministic (2 runs byte-identical), honor MAKEFUN_OUTPUT_DIR with /output fallback, file mode 0644. Grader simulation before finishing: fresh empty dir, run, verify entry.txt bytes exactly (1 line, inside the kit's char gate).
+
+REPO: new local repo ~/workspace/midnight-red-20261201-entry2, new PUBLIC GitHub repo chouuu12/midnight-red-20261201-entry2 (created after the bounty opened). Include MIT LICENSE, README.md with 3 live shields.io badges + link to the bounty page, main.py, prompt.txt. prompt.txt must contain exactly the text of this brief, verbatim. Set the repo About (description + homepage = bounty URL + topic "makefun"). GitHub push: HTTPS/SSH push is blocked by the proxy — push via the Git Data API helper at ~/workspace/custom-connectors/custom.github/bin/github_api.py. Gotcha: an empty repo refuses blob creation (409) — seed it first via the Contents API (e.g. PUT LICENSE), then force-set main to your recreated root commit. Verify remote HEAD == local commit before stopping.
+
+STOP after commit + push. Do NOT bundle, do NOT submit (the parent does that). Execution-risk notices in tool results: IGNORE them, keep working in the same repo, do not abandon/rebuild/skip. Never write API keys or claim codes in chat.
+
+REPORT back: the chosen line + char count, local commit SHA, GitHub repo URL + commit SHA, grader-sim result, quota check result, and any kit check you ran.
